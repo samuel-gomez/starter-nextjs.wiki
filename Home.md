@@ -1,4 +1,4 @@
-Welcome to the starter-nextjs wiki!
+# Welcome to the starter-nextjs wiki!
 
 https://vercel.com/samuel-gomez/starter-nextjs
 
